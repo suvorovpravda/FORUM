@@ -30,6 +30,7 @@ flowchart TB
     A --> T["ATRIUM<br/>Site & interfaces"]
     A --> V["VULCANUS<br/>Socle technique"]
     A --> S["SIBYLLA<br/>IA privée"]
+    A --> X["VOX<br/>Interopérabilité vocale"]
     A --> P["PRÆTOR<br/>Recherche privée"]
     A --> O["OFFICINA<br/>Laboratoire ouvert"]
     classDef group fill:#24292f,color:#fff,stroke:#b91f35,stroke-width:3px
@@ -37,22 +38,23 @@ flowchart TB
     classDef internal fill:#f6f8fa,color:#24292f,stroke:#8250df
     class A group
     class T,O public
-    class V,S,P internal
+    class V,S,P,X internal
 ```
 
 | Système | Mission | Périmètre |
 | :--- | :--- | :--- |
 | **ATRIUM** | Concevoir des interfaces claires, accessibles et utiles ; nouvelle identité Provence en ligne. | [Site officiel](https://ardoise-associes.ch/) |
-| **VULCANUS** | Développer les fondations de fiabilité et de qualification. | Développement interne |
+| **VULCANUS** | Développer la fiabilité, la maintenance réversible et la qualification des postes. | Recherche et développement internes |
 | **SIBYLLA** | Rechercher l'intelligence artificielle locale et la confidentialité. | Recherche interne |
 | **PRÆTOR** | Étudier les diagnostics et la recherche quantitative avec des preuves vérifiables. | Recherche privée, pas de service financier proposé |
+| **VOX** | Étudier des interfaces vocales configurables et des choix de fournisseurs IA. | Recherche indépendante, non commercialisée |
 | **OFFICINA** | Expérimenter et partager des composants logiciels indépendants. | [Laboratoire open source](https://github.com/suvorovpravda/Forge-3967-Labs) |
 
 ## Cap actuel
 
 | Étape | Situation publique |
 |---|---|
-| **Site & interfaces** | [Vitrine accessible, offre actualisée](https://ardoise-associes.ch/tarifs.html#packs-geres) ; refonte visuelle à étudier |
+| **Site & interfaces** | [Vitrine accessible, offre actualisée](https://ardoise-associes.ch/tarifs.html#packs-geres)  ; identité Provence publiée, amélioration continue |
 | **Recherche et ingénierie** | Développement interne ; validation avant toute ouverture |
 | **Open source** | Socle public vérifiable, missions ouvertes et revue des contributions |
 | **Documentation** | Roadmap publique et distinction entre résultats et objectifs |
