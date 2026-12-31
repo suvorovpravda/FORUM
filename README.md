@@ -1,2 +1,72 @@
-# FORUM
-Ardoise &amp; Associés — présentation des systèmes, feuille de route publique et portes d’entrée pour contribuer.
+<p align="center"><img src="assets/forum.svg" alt="FORUM · Ardoise & Associés" width="100%"></p>
+
+<h1 align="center">FORUM</h1>
+<p align="center"><strong>Construire. Qualifier. Livrer.</strong><br>Le point d'entrée public de l'écosystème Ardoise & Associés.</p>
+
+<p align="center">
+  <a href="https://ardoise-associes.ch/"><img alt="Site officiel" src="https://img.shields.io/badge/ARDOISE%20%26%20ASSOCIÉS-site%20officiel-24292f"></a>
+  <a href="https://github.com/suvorovpravda/Forge-3967-Labs"><img alt="OFFICINA laboratoire public" src="https://img.shields.io/badge/OFFICINA-laboratoire%20public-b91f35"></a>
+  <a href="ROADMAP.md"><img alt="Roadmap 31 décembre 2026" src="https://img.shields.io/badge/ROADMAP-31%20d%C3%A9cembre%202026-8250df"></a>
+</p>
+<p align="center"><a href="#vision">Vision</a> · <a href="#architecture">Les systèmes</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="CONTRIBUTING.md">Contribuer</a> · <a href="PUBLICATION.md">Confidentialité</a></p>
+
+---
+
+<a id="vision"></a>
+
+## Une ambition : des systèmes utiles, lisibles et vérifiables
+
+Ardoise & Associés associe conseil numérique, ingénierie et recherche appliquée. Notre démarche privilégie des solutions maîtrisables, des parcours clairs, la protection des données et la qualification par des preuves.
+
+**FORUM** est la vitrine publique du groupe. Il présente sa direction, son organisation et les portes d'entrée pour contribuer. Ce n'est pas un dépôt de code interne.
+
+<a id="architecture"></a>
+
+## L'écosystème
+
+```mermaid
+flowchart TB
+    A["ARDOISE & ASSOCIÉS<br/>Direction commune"]
+    A --> T["ATRIUM<br/>Site & interfaces"]
+    A --> V["VULCANUS<br/>Socle technique"]
+    A --> S["SIBYLLA<br/>IA privée"]
+    A --> P["PRÆTOR<br/>Recherche privée"]
+    A --> O["OFFICINA<br/>Laboratoire ouvert"]
+    classDef group fill:#24292f,color:#fff,stroke:#b91f35,stroke-width:3px
+    classDef public fill:#b91f35,color:#fff,stroke:#24292f
+    classDef internal fill:#f6f8fa,color:#24292f,stroke:#8250df
+    class A group
+    class T,O public
+    class V,S,P internal
+```
+
+| Système | Mission | Périmètre |
+| :--- | :--- | :--- |
+| **ATRIUM** | Concevoir des interfaces claires, accessibles et utiles. | [Site officiel](https://ardoise-associes.ch/) |
+| **VULCANUS** | Développer les fondations de fiabilité et de qualification. | Développement interne |
+| **SIBYLLA** | Rechercher l'intelligence artificielle locale et la confidentialité. | Recherche interne |
+| **PRÆTOR** | Étudier les diagnostics et la recherche quantitative avec des preuves vérifiables. | Recherche privée, pas de service financier proposé |
+| **OFFICINA** | Expérimenter et partager des composants logiciels indépendants. | [Laboratoire open source](https://github.com/suvorovpravda/Forge-3967-Labs) |
+
+## Cap actuel
+
+| Étape | Situation publique |
+|---|---|
+| **Site & interfaces** | Vitrine accessible ; amélioration continue de l'expérience |
+| **Recherche et ingénierie** | Développement interne ; validation avant toute ouverture |
+| **Open source** | Socle public vérifiable, missions ouvertes et revue des contributions |
+| **Documentation** | Roadmap publique et distinction entre résultats et objectifs |
+
+[**Voir la feuille de route →**](ROADMAP.md)
+
+## Construisons avec OFFICINA
+
+Vous aimez Rust, Python, WebAssembly, les interfaces, la qualité ou la documentation ? Des missions autonomes, des fixtures fictives et des critères explicites vous permettent de contribuer sans accès interne.
+
+<p align="center"><a href="https://github.com/suvorovpravda/Forge-3967-Labs/issues/22"><strong>CHOISIR UNE MISSION →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/suvorovpravda/Forge-3967-Labs"><strong>EXPLORER OFFICINA →</strong></a></p>
+
+## Une frontière claire
+
+FORUM présente. OFFICINA met à disposition ses propres briques open source. Les développements internes, leur code, leurs preuves et leurs données restent privés. Aucun système de recherche interne n'est présenté comme produit commercial disponible ou rentabilité démontrée. [Notre charte de publication](PUBLICATION.md).
+
+<p align="center"><strong>ARDOISE &amp; ASSOCIÉS</strong><br><a href="https://ardoise-associes.ch/">Site officiel</a> · <a href="ROADMAP.md">Roadmap publique</a> · <a href="CONTRIBUTING.md">Contribution</a></p>
