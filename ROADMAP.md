@@ -1,3 +1,5 @@
+[Français](LANGUAGES.md#fr) · [English](LANGUAGES.md#en) · [Русский](LANGUAGES.md#ru)
+
 <h1 align="center">FORUM · Roadmap publique</h1>
 
 <p align="center"><strong>Une direction commune. Des systèmes spécialisés. Des résultats vérifiables.</strong><br><a href="README.md">← FORUM</a> · <a href="CONTRIBUTING.md">Contribuer</a> · <a href="PUBLICATION.md">Cadre de publication</a></p>
@@ -13,6 +15,7 @@
 | **SIBYLLA** | 🟠 Recherche interne | Développer des usages locaux respectueux de la confidentialité |
 | **PRÆTOR** | 🟠 Recherche privée | Étudier les diagnostics quantitativement vérifiables |
 | **VOX** | 🟠 Recherche indépendante | Étudier la fiabilité vocale et les connecteurs IA documentés, sans intégration non autorisée |
+| **LIMEN** | 🟠 Recherche non commerciale | Auditer l’îlot dynamique natif de WacOS et préparer des contributions ciblées, sans réutilisation hors licence |
 | **OFFICINA** | 🟢 Laboratoire ouvert | Construire, tester et documenter des briques autonomes |
 
 ## 🎯 Trajectoire publique
