@@ -8,7 +8,7 @@
 
 | Système | État public | Direction |
 | :--- | :---: | :--- |
-| **ATRIUM** | 🟢 Vitrine accessible | Simplifier les parcours, améliorer clarté et accessibilité |
+| **ATRIUM** | 🟢 Vitrine accessible ; [offre actualisée](https://ardoise-associes.ch/tarifs.html#packs-geres) | Refonte de la direction visuelle, simplification des parcours et accessibilité |
 | **VULCANUS** | 🟠 Développement interne | Renforcer fiabilité, reproductibilité et continuité |
 | **SIBYLLA** | 🟠 Recherche interne | Développer des usages locaux respectueux de la confidentialité |
 | **PRÆTOR** | 🟠 Recherche privée | Étudier les diagnostics quantitativement vérifiables |
@@ -56,5 +56,6 @@ Au 31 décembre 2026, huit tickets publics sont ouverts, dont un ticket de coord
 
 - 31/12/2026 : création de FORUM ; vitrine et feuille de route publiques.
 - 31/12/2026 : OFFICINA conserve son dépôt historique et ses liens de contribution.
+- 31/12/2026 : ATRIUM actualise la présentation des services et des packs sur devis ; étude de refonte visuelle distincte.
 
 </details>
