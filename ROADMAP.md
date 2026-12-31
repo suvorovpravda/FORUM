@@ -9,9 +9,10 @@
 | Système | État public | Direction |
 | :--- | :---: | :--- |
 | **ATRIUM** | 🟢 [Nouvelle vitrine Provence en ligne](https://ardoise-associes.ch/) ; [offres](https://ardoise-associes.ch/tarifs.html#packs-geres) | Simplification des parcours, accessibilité et vérification mobile |
-| **VULCANUS** | 🟠 Développement interne | Renforcer fiabilité, reproductibilité et continuité |
+| **VULCANUS** | 🟠 Développement interne | Renforcer fiabilité, maintenance réversible et reproductibilité des postes |
 | **SIBYLLA** | 🟠 Recherche interne | Développer des usages locaux respectueux de la confidentialité |
 | **PRÆTOR** | 🟠 Recherche privée | Étudier les diagnostics quantitativement vérifiables |
+| **VOX** | 🟠 Recherche indépendante | Étudier la fiabilité vocale et les connecteurs IA documentés, sans intégration non autorisée |
 | **OFFICINA** | 🟢 Laboratoire ouvert | Construire, tester et documenter des briques autonomes |
 
 ## 🎯 Trajectoire publique
@@ -50,7 +51,7 @@ Au 31 décembre 2026, huit tickets publics sont ouverts, dont un ticket de coord
 
 [Programme de contribution #22](https://github.com/suvorovpravda/Forge-3967-Labs/issues/22) · [Roadmap détaillée OFFICINA](https://github.com/suvorovpravda/Forge-3967-Labs/blob/main/ROADMAP.md).
 
-**Règle :** les jalons internes restent des objectifs de recherche, pas des produits déployés ni des promesses de performance.
+**Règle :** les jalons internes restent des objectifs de recherche, pas des produits déployés ni des promesses de performance. La recherche d'interopérabilité avec des interfaces tierces est distincte de toute distribution ou commercialisation ; chaque licence doit être respectée.
 
 <details><summary>Historique des mises à jour</summary>
 
