@@ -1,5 +1,5 @@
 
-<p align="center"><strong>FR · EN · RU</strong> — <a href="LANGUAGES.md#fr">Français</a> · <a href="LANGUAGES.md#en">English</a> · <a href="LANGUAGES.md#ru">Русский</a></p>
+<p align="center"><strong>FR · EN · RU</strong> — <a href="README.md">Français</a> · <a href="README.en.md">English</a> · <a href="README.ru.md">Русский</a></p>
 
 **FR :** vitrine publique et accès aux projets. **EN:** public overview and project entry points. **RU:** публичное представление и ресурсы проектов.
 
