@@ -42,7 +42,7 @@ flowchart TB
 
 | Système | Mission | Périmètre |
 | :--- | :--- | :--- |
-| **ATRIUM** | Concevoir des interfaces claires, accessibles et utiles. | [Site officiel](https://ardoise-associes.ch/) |
+| **ATRIUM** | Concevoir des interfaces claires, accessibles et utiles ; nouvelle identité Provence en ligne. | [Site officiel](https://ardoise-associes.ch/) |
 | **VULCANUS** | Développer les fondations de fiabilité et de qualification. | Développement interne |
 | **SIBYLLA** | Rechercher l'intelligence artificielle locale et la confidentialité. | Recherche interne |
 | **PRÆTOR** | Étudier les diagnostics et la recherche quantitative avec des preuves vérifiables. | Recherche privée, pas de service financier proposé |
