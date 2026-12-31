@@ -63,3 +63,88 @@ Au 31 décembre 2026, huit tickets publics sont ouverts, dont un ticket de coord
 - 31/12/2026 : ATRIUM publie une nouvelle identité Provence, au service notamment des exploitations agricoles, viticoles, des élevages et des petites entreprises ; services à la carte et packs sur devis.
 
 </details>
+
+
+<a id="en-roadmap"></a>
+# FORUM · Public roadmap — English
+
+**One shared direction. Specialized systems. Verifiable results.** [FORUM](README.md) · [Contribute](CONTRIBUTING.md) · [Publication charter](PUBLICATION.md). Edition: 31 December 2026. Statuses are qualitative, without artificial progress estimates or promised timelines.
+
+| System | Public status | Direction |
+|---|---|---|
+| ATRIUM | 🟢 [Provence website online](https://ardoise-associes.ch/); [offer](https://ardoise-associes.ch/tarifs.html#packs-geres) | Simplify journeys, improve accessibility and verify mobile |
+| VULCANUS | 🟠 Internal development | Improve reliability, reversible maintenance and workstation reproducibility |
+| SIBYLLA | 🟠 Internal research | Local, privacy-respecting AI use |
+| PRÆTOR | 🟠 Private research | Quantitatively verifiable diagnostics |
+| VOX | 🟠 Independent research | Voice reliability and documented AI connectors, no unauthorized integration |
+| LIMEN | 🟠 Non-commercial research | Audit the native WacOS island; targeted contributions only, no reuse outside licence |
+| OFFICINA | 🟢 Open laboratory | Build, test and document standalone components |
+
+### Public trajectory
+
+1. Foundation: website and laboratory; maintain accessible ATRIUM and welcoming OFFICINA with clearly described missions.
+2. Qualification: improve interfaces, documentation and reproduction; observable checks and independent reviews.
+3. Consolidation: usability and quality; release relevant standalone components after verifying provenance, licence, confidentiality and qualification.
+4. Open eligible components; continually measure, correct and simplify. No automatic release of private R&D.
+
+### Contribute now with OFFICINA
+
+As of 31 December 2026, eight public issues were open, including coordination. One draft PR remained to be qualified.
+
+| Mission | Area |
+|---|---|
+| [#7 Cross-platform reproduction](https://github.com/suvorovpravda/Forge-3967-Labs/issues/7) | Windows/macOS tests |
+| [#3 Accessible interface](https://github.com/suvorovpravda/Forge-3967-Labs/issues/3) | UX and accessibility |
+| [#11 WebAssembly binding](https://github.com/suvorovpravda/Forge-3967-Labs/issues/11) | Rust/WASM |
+| [#14 Measurement bench](https://github.com/suvorovpravda/Forge-3967-Labs/issues/14) | Reproducible performance |
+| [#15 Synthetic document evidence](https://github.com/suvorovpravda/Forge-3967-Labs/issues/15) | Diagnostic quality |
+| [#20 Dependencies and licences](https://github.com/suvorovpravda/Forge-3967-Labs/issues/20) | Provenance |
+| [#21 Synthetic file integrity](https://github.com/suvorovpravda/Forge-3967-Labs/issues/21) | Tests and integrity |
+
+[Contribution programme #22](https://github.com/suvorovpravda/Forge-3967-Labs/issues/22) · [Detailed OFFICINA roadmap](https://github.com/suvorovpravda/Forge-3967-Labs/blob/main/ROADMAP.md).
+
+Internal milestones are research objectives, not deployed products or performance promises. Interoperability research is distinct from distribution or commercial use; respect each licence.
+
+Update history: 31/12/2026 — FORUM created (public overview and roadmap); OFFICINA retained its historic repository and contribution links; ATRIUM published the new Provence identity, notably serving agriculture, wine-growing, livestock and small businesses; individual services and managed packages are quoted separately.
+
+<a id="ru-roadmap"></a>
+# FORUM · Публичная дорожная карта — русский
+
+**Единое направление. Специализированные системы. Проверяемые результаты.** [FORUM](README.md) · [Участие](CONTRIBUTING.md) · [Хартия публикации](PUBLICATION.md). Редакция от 31.12.2026. Статусы качественные, без искусственных процентов готовности и обещаний сроков.
+
+| Система | Публичный статус | Направление |
+|---|---|---|
+| ATRIUM | 🟢 [Сайт Provence опубликован](https://ardoise-associes.ch/); [предложения](https://ardoise-associes.ch/tarifs.html#packs-geres) | Упростить пользовательские сценарии, улучшить доступность, проверить мобильные устройства |
+| VULCANUS | 🟠 Внутренняя разработка | Повысить надёжность, обратимость обслуживания и воспроизводимость рабочих мест |
+| SIBYLLA | 🟠 Внутренние исследования | Локальный ИИ с защитой конфиденциальности |
+| PRÆTOR | 🟠 Закрытые исследования | Количественно проверяемая диагностика |
+| VOX | 🟠 Независимые исследования | Надёжность голосового взаимодействия и документированные интеграции ИИ, без неразрешённых подключений |
+| LIMEN | 🟠 Некоммерческие исследования | Аудит встроенной панели WacOS, целевые вклады в исходный проект, без использования вне лицензии |
+| OFFICINA | 🟢 Открытая лаборатория | Разрабатывать, проверять и документировать автономные компоненты |
+
+### Публичная траектория
+
+1. Основа: сайт и лаборатория; поддерживать доступность ATRIUM и открытость OFFICINA, ясно формулировать задачи.
+2. Проверка: улучшать интерфейсы, документацию и воспроизведение результатов; наблюдаемые проверки и независимый обзор.
+3. Консолидация: удобство и качество; открывать подходящие автономные компоненты после проверки происхождения, лицензии, конфиденциальности и результатов испытаний.
+4. Открывать допустимые компоненты; постоянно измерять, исправлять и упрощать. Никакой автоматической публикации закрытых исследований.
+
+### Участие в OFFICINA
+
+На 31.12.2026 было открыто восемь публичных issue, включая координационное. Один черновик PR ещё подлежит проверке.
+
+| Задача | Область |
+|---|---|
+| [#7 Воспроизведение на разных платформах](https://github.com/suvorovpravda/Forge-3967-Labs/issues/7) | Тесты Windows/macOS |
+| [#3 Доступный интерфейс](https://github.com/suvorovpravda/Forge-3967-Labs/issues/3) | UX и доступность |
+| [#11 Связь с WebAssembly](https://github.com/suvorovpravda/Forge-3967-Labs/issues/11) | Rust/WASM |
+| [#14 Измерительный стенд](https://github.com/suvorovpravda/Forge-3967-Labs/issues/14) | Воспроизводимая производительность |
+| [#15 Синтетические документальные доказательства](https://github.com/suvorovpravda/Forge-3967-Labs/issues/15) | Качество диагностики |
+| [#20 Зависимости и лицензии](https://github.com/suvorovpravda/Forge-3967-Labs/issues/20) | Происхождение |
+| [#21 Целостность синтетических файлов](https://github.com/suvorovpravda/Forge-3967-Labs/issues/21) | Тесты и целостность |
+
+[Программа участия #22](https://github.com/suvorovpravda/Forge-3967-Labs/issues/22) · [Подробная карта OFFICINA](https://github.com/suvorovpravda/Forge-3967-Labs/blob/main/ROADMAP.md).
+
+Внутренние этапы — исследовательские цели, а не развёрнутые продукты или обещания производительности. Исследование совместимости с внешними интерфейсами отличается от распространения и коммерческого использования; соблюдайте каждую лицензию.
+
+История: 31.12.2026 — создан FORUM (публичное представление и дорожная карта); OFFICINA сохранила исторический репозиторий и ссылки участия; ATRIUM опубликовал новую идентичность Provence, в частности для сельского хозяйства, виноградарства, животноводства и малого бизнеса; отдельные услуги и пакеты рассчитываются индивидуально.
