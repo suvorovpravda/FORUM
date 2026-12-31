@@ -1,3 +1,8 @@
+
+<p align="center"><strong>FR · EN · RU</strong> — <a href="LANGUAGES.md#fr">Français</a> · <a href="LANGUAGES.md#en">English</a> · <a href="LANGUAGES.md#ru">Русский</a></p>
+
+**FR :** vitrine publique et accès aux projets. **EN:** public overview and project entry points. **RU:** публичное представление и ресурсы проектов.
+
 <p align="center"><img src="assets/forum.svg" alt="FORUM · Ardoise & Associés" width="100%"></p>
 
 <h1 align="center">FORUM</h1>
@@ -31,6 +36,7 @@ flowchart TB
     A --> V["VULCANUS<br/>Socle technique"]
     A --> S["SIBYLLA<br/>IA privée"]
     A --> X["VOX<br/>Interopérabilité vocale"]
+    A --> L["LIMEN<br/>Îlot dynamique"]
     A --> P["PRÆTOR<br/>Recherche privée"]
     A --> O["OFFICINA<br/>Laboratoire ouvert"]
     classDef group fill:#24292f,color:#fff,stroke:#b91f35,stroke-width:3px
@@ -38,7 +44,7 @@ flowchart TB
     classDef internal fill:#f6f8fa,color:#24292f,stroke:#8250df
     class A group
     class T,O public
-    class V,S,P,X internal
+    class V,S,P,X,L internal
 ```
 
 | Système | Mission | Périmètre |
@@ -48,6 +54,7 @@ flowchart TB
 | **SIBYLLA** | Rechercher l'intelligence artificielle locale et la confidentialité. | Recherche interne |
 | **PRÆTOR** | Étudier les diagnostics et la recherche quantitative avec des preuves vérifiables. | Recherche privée, pas de service financier proposé |
 | **VOX** | Étudier des interfaces vocales configurables et des choix de fournisseurs IA. | Recherche indépendante, non commercialisée |
+| **LIMEN** | Étudier l’îlot dynamique natif de WacOS, ses activités et interactions. | Recherche non commerciale ; [contributions WacOS](https://github.com/suvorovpravda/WacOS/tree/limen/dynamic-island-research) |
 | **OFFICINA** | Expérimenter et partager des composants logiciels indépendants. | [Laboratoire open source](https://github.com/suvorovpravda/Forge-3967-Labs) |
 
 ## Cap actuel
