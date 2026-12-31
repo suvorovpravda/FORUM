@@ -52,10 +52,11 @@ flowchart TB
 
 | Étape | Situation publique |
 |---|---|
-| **Site & interfaces** | Vitrine accessible ; amélioration continue de l'expérience |
+| **Site & interfaces** | [Vitrine accessible, offre actualisée](https://ardoise-associes.ch/tarifs.html#packs-geres) ; refonte visuelle à étudier |
 | **Recherche et ingénierie** | Développement interne ; validation avant toute ouverture |
 | **Open source** | Socle public vérifiable, missions ouvertes et revue des contributions |
 | **Documentation** | Roadmap publique et distinction entre résultats et objectifs |
+| **Offres du cabinet** | Services à la carte et trois familles de matériel géré [sur devis](https://ardoise-associes.ch/tarifs.html#packs-geres) |
 
 [**Voir la feuille de route →**](ROADMAP.md)
 
