@@ -1,6 +1,8 @@
 
 <p align="center"><strong>FR · EN · RU</strong> — <a href="README.md">Français</a> · <a href="README.en.md">English</a> · <a href="README.ru.md">Русский</a></p>
 
+> **État courant / Status / Состояние · 1/01/2027.** [FR / EN / RU](STATUS.md) — LIMEN-01 : tests et compilation Windows réussis ; qualification graphique ouverte. VOX distinct. OFFICINA : 8 issues, PR #19 brouillon.
+
 **FR :** vitrine publique et accès aux projets. **EN:** public overview and project entry points. **RU:** публичное представление и ресурсы проектов.
 
 <p align="center"><img src="assets/forum.svg" alt="FORUM · Ardoise & Associés" width="100%"></p>
