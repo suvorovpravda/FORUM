@@ -1,6 +1,7 @@
 # FORUM — Ardoise & Associés
 
-> **Текущее состояние / État / Status · 2027-01-01.** [FR / EN / RU](STATUS.md) — Тесты и сборка Windows LIMEN-01 успешны; визуальная проверка впереди. VOX отдельно. OFFICINA: 8 задач, PR #19 черновик.
+> **État courant / Current status / Текущее состояние.** [FR / EN / RU](STATUS.md)
+> Source unique actualisée / Single current source / Единый актуальный источник.
 
 [Français](README.md) · [English](README.en.md) · Русский
 
