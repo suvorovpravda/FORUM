@@ -4,6 +4,8 @@
 > **État courant / Current status / Текущее состояние.** [FR / EN / RU](STATUS.md)
 > Source unique actualisée / Single current source / Единый актуальный источник.
 
+**[Organisation, hiérarchie et missions (FR/EN/RU)](ORGANISATION.md)**
+
 **FR :** vitrine publique et accès aux projets. **EN:** public overview and project entry points. **RU:** публичное представление и ресурсы проектов.
 
 <p align="center"><img src="assets/forum.svg" alt="FORUM · Ardoise & Associés" width="100%"></p>
@@ -42,9 +44,9 @@ flowchart TB
     A --> L["LIMEN<br/>Îlot dynamique"]
     A --> P["PRÆTOR<br/>Recherche privée"]
     A --> O["OFFICINA<br/>Laboratoire ouvert"]
-    classDef group fill:#24292f,color:#fff,stroke:#b91f35,stroke-width:3px
-    classDef public fill:#b91f35,color:#fff,stroke:#24292f
-    classDef internal fill:#f6f8fa,color:#24292f,stroke:#8250df
+    classDef group fill:#314D36,color:#F7F1E5,stroke:#C99238,stroke-width:3px
+    classDef public fill:#AAB59A,color:#263831,stroke:#314D36
+    classDef internal fill:#F7F1E5,color:#263831,stroke:#8A907F
     class A group
     class T,O public
     class V,S,P,X,L internal
