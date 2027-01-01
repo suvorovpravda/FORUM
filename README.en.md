@@ -1,5 +1,7 @@
 # FORUM — Ardoise & Associés
 
+> **Current status / État / Состояние · 2027-01-01.** [FR / EN / RU](STATUS.md) — LIMEN-01 Windows tests and build passed; visual qualification pending. VOX separate. OFFICINA: 8 issues, draft PR #19.
+
 [Français](README.md) · English · [Русский](README.ru.md)
 
 <p align="center"><img src="assets/forum.svg" alt="FORUM · Ardoise & Associés" width="100%"></p>
