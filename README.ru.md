@@ -3,6 +3,8 @@
 > **État courant / Current status / Текущее состояние.** [FR / EN / RU](STATUS.md)
 > Source unique actualisée / Single current source / Единый актуальный источник.
 
+**[Организация, иерархия и задачи (FR/EN/RU)](ORGANISATION.md)**
+
 [Français](README.md) · [English](README.en.md) · Русский
 
 <p align="center"><img src="assets/forum.svg" alt="FORUM · Ardoise & Associés" width="100%"></p>
