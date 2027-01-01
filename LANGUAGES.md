@@ -1,9 +1,7 @@
 # FORUM — FR · EN · RU
 
-> **État courant / Current status / Текущее состояние · 2027-01-01.** [FR / EN / RU](STATUS.md)
-> FR : LIMEN-01 : tests et compilation Windows réussis ; qualification graphique ouverte. VOX distinct. OFFICINA : 8 issues, PR #19 brouillon.
-> EN: LIMEN-01 Windows tests and build passed; visual qualification pending. VOX separate. OFFICINA: 8 issues, draft PR #19.
-> RU: Тесты и сборка Windows LIMEN-01 успешны; визуальная проверка впереди. VOX отдельно. OFFICINA: 8 задач, PR #19 черновик.
+> **État courant / Current status / Текущее состояние.** [FR / EN / RU](STATUS.md)
+> Source unique actualisée / Single current source / Единый актуальный источник.
 > Les états datés ci-dessous restent historiques. / Dated entries below remain historical. / Датированные записи ниже исторические.
 
 [Français](#fr) · [English](#en) · [Русский](#ru)
