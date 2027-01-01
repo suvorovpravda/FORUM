@@ -2,7 +2,7 @@
 
 **ARDOISE & ASSOCIÉS** · Architecture fonctionnelle / Functional architecture / Функциональная архитектура
 
-**La Table ronde / The Round Table / Круглый стол** — nomenclature principalement arthurienne, avec Xenia et Oksana à la direction et à l’orchestration. Xenia dirige la coordination ; les prénoms désignent des rôles et les appellations latines restent les identifiants historiques des projets. / Mostly Arthurian-inspired role names, with Xenia and Oksana at direction and orchestration; the Latin labels remain historical identifiers. / Имена преимущественно вдохновлены артуровскими легендами; Ксения руководит, Оксана координирует; латинские названия остаются историческими идентификаторами.
+**Le Conseil Ardoise / The Ardoise Council / Совет Ardoise** — nomenclature de présentation à prénoms slaves, avec Xenia et Oksana au sommet. Les prénoms désignent des rôles et les appellations historiques restent les identifiants techniques. / Slavic-inspired display names, with Xenia and Oksana at the head; historical labels remain technical identifiers. / Славянские имена, Ксения и Оксана во главе; исторические обозначения остаются техническими идентификаторами.
 
 [Français](#fr) · [English](#en) · [Русский](#ru) · [État / Status](STATUS.md)
 
@@ -10,18 +10,18 @@
 flowchart TB
     U["Ardoise3967<br/>Décision · Decision · Решение"] --> X["XENIA<br/>Direction opérationnelle"]
     X --> C["OKSANA · CURSOR<br/>Orchestration"]
-    C --> G["CARADOC · VIGIL<br/>Veille défensive"]
-    C --> F["GAUVAIN · FABER<br/>Ingénierie"]
-    C --> S["BÉDIVÈRE · SCRIBA<br/>Relève locale"]
+    C --> G["VIKTOR · VIGIL<br/>Veille défensive"]
+    C --> F["MAKSIM · FABER<br/>Ingénierie"]
+    C --> S["PAVEL · SCRIBA<br/>Relève locale"]
     C --> P["Pôles · Projects · Проекты"]
-    P --> A["GUENIÈVRE · ATRIUM<br/>Interfaces"]
-    P --> V["LANCELOT · VULCANUS<br/>Qualification"]
-    P --> B["MERLIN · SIBYLLA<br/>IA locale"]
-    P --> L["GALAHAD · LIMEN<br/>Îlot"]
-    P --> O["YVAIN · VOX<br/>Voix"]
-    P --> R["PERCEVAL · PRÆTOR<br/>Recherche"]
-    P --> K["BOHORT · OFFICINA<br/>Contributions"]
-    C --> J["TALIESIN · FORUM<br/>Communication"]
+    P --> A["ALINA · ATRIUM<br/>Interfaces"]
+    P --> V["ALEXEÏ · VULCANUS<br/>Qualification"]
+    P --> B["DMITRI · SIBYLLA<br/>IA locale"]
+    P --> L["ILYA · LIMEN<br/>Îlot"]
+    P --> O["VERA · VOX<br/>Voix"]
+    P --> R["NIKOLAÏ · PRÆTOR<br/>Recherche"]
+    P --> K["BORIS · OFFICINA<br/>Contributions"]
+    C --> J["SOFIA · FORUM<br/>Communication"]
     classDef direction fill:#314D36,color:#F7F1E5,stroke:#C99238,stroke-width:2px
     classDef transverse fill:#AAB59A,color:#263831,stroke:#314D36
     classDef product fill:#F7F1E5,color:#263831,stroke:#8A907F
@@ -39,17 +39,17 @@ Notre objectif est de rendre l'ingénierie numérique plus fiable et compréhens
 |---|---|---|---|
 | Direction | **XENIA / КСЕНИЯ** | Coordination opérationnelle, priorisation, revue indépendante et synthèse des résultats. | Un point de reprise cohérent. |
 | Transversal | **Oksana / Оксана** · `CURSOR` | Orchestration sous la direction de Xenia : répartition des missions autorisées, suivi de leurs états et remise des résultats à Xenia pour validation. | Continuité, sans doublons. |
-| Transversal | **Gauvain / Гавейн** · `FABER` | Développement, correctifs et tests dans un périmètre défini. | Travail reproductible, contrôlable. |
-| Transversal | **Bédivère / Бедивер** · `SCRIBA` | Relève locale supervisée, synthèse et propositions de correctifs. | Moins de dépendance aux ressources distantes. |
-| Transversal | **Caradoc / Карадок** · `VIGIL` | Veille défensive, signalement d'anomalies et contrôle de disponibilité. | Alertes utiles, respect de la confidentialité. |
-| Pôle | **Guenièvre / Гвиневра** · `ATRIUM` | Site, interfaces, expérience utilisateur, accessibilité et direction artistique Provence. | Des outils lisibles, adaptés au terrain. |
-| Pôle | **Lancelot / Ланселот** · `VULCANUS` | Qualification technique et maintenance réversible en laboratoire. | Détecter les régressions avant livraison. |
-| Pôle | **Merlin / Мерлин** · `SIBYLLA` | Recherche IA privée et architecture local-first. | Maîtrise des données et portabilité. |
-| Pôle | **Galahad / Галахад** · `LIMEN` | Recherche sur l'îlot dynamique et les interactions WacOS. | Accès unifié et rapide aux activités. |
-| Pôle | **Yvain / Ивейн** · `VOX` | Recherche sur l'interface vocale, la transcription et le contrôle de confidentialité. | Interactions accessibles, contrôle utilisateur. |
-| Pôle | **Perceval / Персиваль** · `PRÆTOR` | Recherche quantitative et diagnostics privés. | Évaluer avant de décider ; aucun service financier. |
-| Pôle | **Bohort / Борс** · `OFFICINA` | Laboratoire public de composants autonomes et contributions. | Partage et validation reproductible. |
-| Vitrine | **Taliesin / Талиесин** · `FORUM` | Présenter les travaux publics, leur état et les modalités de contribution. | Transparence sans divulgation privée. |
+| Transversal | **Maksim / Максим** · `FABER` | Développement, correctifs et tests dans un périmètre défini. | Travail reproductible, contrôlable. |
+| Transversal | **Pavel / Павел** · `SCRIBA` | Relève locale supervisée, synthèse et propositions de correctifs. | Moins de dépendance aux ressources distantes. |
+| Transversal | **Viktor / Виктор** · `VIGIL` | Veille défensive, signalement d'anomalies et contrôle de disponibilité. | Alertes utiles, respect de la confidentialité. |
+| Pôle | **Alina / Алина** · `ATRIUM` | Site, interfaces, expérience utilisateur, accessibilité et direction artistique Provence. | Des outils lisibles, adaptés au terrain. |
+| Pôle | **Alexeï / Алексей** · `VULCANUS` | Qualification technique et maintenance réversible en laboratoire. | Détecter les régressions avant livraison. |
+| Pôle | **Dmitri / Дмитрий** · `SIBYLLA` | Recherche IA privée et architecture local-first. | Maîtrise des données et portabilité. |
+| Pôle | **Ilya / Илья** · `LIMEN` | Recherche sur l'îlot dynamique et les interactions WacOS. | Accès unifié et rapide aux activités. |
+| Pôle | **Vera / Вера** · `VOX` | Recherche sur l'interface vocale, la transcription et le contrôle de confidentialité. | Interactions accessibles, contrôle utilisateur. |
+| Pôle | **Nikolaï / Николай** · `PRÆTOR` | Recherche quantitative et diagnostics privés. | Évaluer avant de décider ; aucun service financier. |
+| Pôle | **Boris / Борис** · `OFFICINA` | Laboratoire public de composants autonomes et contributions. | Partage et validation reproductible. |
+| Vitrine | **Sofia / София** · `FORUM` | Présenter les travaux publics, leur état et les modalités de contribution. | Transparence sans divulgation privée. |
 
 **Nomenclature :** les anciennes appellations restent des identifiants techniques ; les prénoms désignent des responsabilités fonctionnelles, non de nouveaux agents autonomes déjà déployés.
 
@@ -64,17 +64,17 @@ Our goal is reliable, understandable digital engineering: every task has a coord
 |---|---|---|---|
 | Direction | **XENIA / КСЕНИЯ** | Operational coordination, prioritization, independent review and reporting. | One coherent point of continuity. |
 | Cross-functional | **Oksana / Оксана** · `CURSOR` | Orchestrate under Xenia’s direction: distribute authorized bounded tasks, track status and submit results to Xenia for validation. | Continuity without duplication. |
-| Cross-functional | **Gauvain / Гавейн** · `FABER` | Develop, fix and test within a defined scope. | Reproducible, reviewable work. |
-| Cross-functional | **Bédivère / Бедивер** · `SCRIBA` | Supervised local fallback, summarization and fix proposals. | Less dependence on remote resources. |
-| Cross-functional | **Caradoc / Карадок** · `VIGIL` | Defensive monitoring, anomaly reporting and availability checks. | Useful alerts and privacy. |
-| Project | **Guenièvre / Гвиневра** · `ATRIUM` | Website, interfaces, UX, accessibility and Provence visual identity. | Readable tools built for real use. |
-| Project | **Lancelot / Ланселот** · `VULCANUS` | Technical qualification and reversible maintenance in a laboratory. | Detect regressions before delivery. |
-| Project | **Merlin / Мерлин** · `SIBYLLA` | Private AI research and local-first architecture. | Data control and portability. |
-| Project | **Galahad / Галахад** · `LIMEN` | Research on WacOS dynamic island and interactions. | Fast, unified activity access. |
-| Project | **Yvain / Ивейн** · `VOX` | Research on voice interfaces, transcription and privacy controls. | Accessible interactions with user control. |
-| Project | **Perceval / Персиваль** · `PRÆTOR` | Private quantitative research and diagnostics. | Evaluate before deciding; no financial service. |
-| Project | **Bohort / Борс** · `OFFICINA` | Public laboratory for standalone components and contributions. | Sharing and reproducible validation. |
-| Showcase | **Taliesin / Талиесин** · `FORUM` | Present public work, status and contribution pathways. | Transparency without private disclosure. |
+| Cross-functional | **Maksim / Максим** · `FABER` | Develop, fix and test within a defined scope. | Reproducible, reviewable work. |
+| Cross-functional | **Pavel / Павел** · `SCRIBA` | Supervised local fallback, summarization and fix proposals. | Less dependence on remote resources. |
+| Cross-functional | **Viktor / Виктор** · `VIGIL` | Defensive monitoring, anomaly reporting and availability checks. | Useful alerts and privacy. |
+| Project | **Alina / Алина** · `ATRIUM` | Website, interfaces, UX, accessibility and Provence visual identity. | Readable tools built for real use. |
+| Project | **Alexeï / Алексей** · `VULCANUS` | Technical qualification and reversible maintenance in a laboratory. | Detect regressions before delivery. |
+| Project | **Dmitri / Дмитрий** · `SIBYLLA` | Private AI research and local-first architecture. | Data control and portability. |
+| Project | **Ilya / Илья** · `LIMEN` | Research on WacOS dynamic island and interactions. | Fast, unified activity access. |
+| Project | **Vera / Вера** · `VOX` | Research on voice interfaces, transcription and privacy controls. | Accessible interactions with user control. |
+| Project | **Nikolaï / Николай** · `PRÆTOR` | Private quantitative research and diagnostics. | Evaluate before deciding; no financial service. |
+| Project | **Boris / Борис** · `OFFICINA` | Public laboratory for standalone components and contributions. | Sharing and reproducible validation. |
+| Showcase | **Sofia / София** · `FORUM` | Present public work, status and contribution pathways. | Transparency without private disclosure. |
 
 **Nomenclature:** previous labels remain technical identifiers; Role names denote functional responsibilities, not additional autonomous agents already deployed.
 
@@ -89,17 +89,17 @@ Our goal is reliable, understandable digital engineering: every task has a coord
 |---|---|---|---|
 | Руководство | **XENIA / КСЕНИЯ** | Оперативная координация, приоритеты, независимая проверка и отчётность. | Единая точка управления. |
 | Общая функция | **Oksana / Оксана** · `CURSOR` | Координация под руководством Ксении: распределение разрешённых ограниченных задач, отслеживание состояния и передача результатов Ксении на проверку. | Непрерывность без дублирования. |
-| Общая функция | **Gauvain / Гавейн** · `FABER` | Разработка, исправления и тестирование в заданных границах. | Воспроизводимая и проверяемая работа. |
-| Общая функция | **Bédivère / Бедивер** · `SCRIBA` | Контролируемый локальный резерв, анализ и предложения исправлений. | Меньшая зависимость от удалённых ресурсов. |
-| Общая функция | **Caradoc / Карадок** · `VIGIL` | Защитный мониторинг, уведомления об аномалиях и проверка доступности. | Полезные уведомления и конфиденциальность. |
-| Проект | **Guenièvre / Гвиневра** · `ATRIUM` | Сайт, интерфейсы, доступность и визуальный стиль Прованса. | Понятные инструменты для практики. |
-| Проект | **Lancelot / Ланселот** · `VULCANUS` | Техническая проверка и обратимое обслуживание в лаборатории. | Поиск регрессий до выпуска. |
-| Проект | **Merlin / Мерлин** · `SIBYLLA` | Исследования частного ИИ и локальной архитектуры. | Контроль данных и переносимость. |
-| Проект | **Galahad / Галахад** · `LIMEN` | Исследование динамического острова и взаимодействий WacOS. | Быстрый единый доступ к действиям. |
-| Проект | **Yvain / Ивейн** · `VOX` | Исследование голосового интерфейса, распознавания речи и конфиденциальности. | Доступность и контроль пользователя. |
-| Проект | **Perceval / Персиваль** · `PRÆTOR` | Частные количественные исследования и диагностика. | Оценка до решения; не финансовая услуга. |
-| Проект | **Bohort / Борс** · `OFFICINA` | Открытая лаборатория автономных компонентов и вкладов. | Обмен опытом и воспроизводимая проверка. |
-| Витрина | **Taliesin / Талиесин** · `FORUM` | Публичное представление работ, статуса и способов участия. | Прозрачность без раскрытия частных данных. |
+| Общая функция | **Maksim / Максим** · `FABER` | Разработка, исправления и тестирование в заданных границах. | Воспроизводимая и проверяемая работа. |
+| Общая функция | **Pavel / Павел** · `SCRIBA` | Контролируемый локальный резерв, анализ и предложения исправлений. | Меньшая зависимость от удалённых ресурсов. |
+| Общая функция | **Viktor / Виктор** · `VIGIL` | Защитный мониторинг, уведомления об аномалиях и проверка доступности. | Полезные уведомления и конфиденциальность. |
+| Проект | **Alina / Алина** · `ATRIUM` | Сайт, интерфейсы, доступность и визуальный стиль Прованса. | Понятные инструменты для практики. |
+| Проект | **Alexeï / Алексей** · `VULCANUS` | Техническая проверка и обратимое обслуживание в лаборатории. | Поиск регрессий до выпуска. |
+| Проект | **Dmitri / Дмитрий** · `SIBYLLA` | Исследования частного ИИ и локальной архитектуры. | Контроль данных и переносимость. |
+| Проект | **Ilya / Илья** · `LIMEN` | Исследование динамического острова и взаимодействий WacOS. | Быстрый единый доступ к действиям. |
+| Проект | **Vera / Вера** · `VOX` | Исследование голосового интерфейса, распознавания речи и конфиденциальности. | Доступность и контроль пользователя. |
+| Проект | **Nikolaï / Николай** · `PRÆTOR` | Частные количественные исследования и диагностика. | Оценка до решения; не финансовая услуга. |
+| Проект | **Boris / Борис** · `OFFICINA` | Открытая лаборатория автономных компонентов и вкладов. | Обмен опытом и воспроизводимая проверка. |
+| Витрина | **Sofia / София** · `FORUM` | Публичное представление работ, статуса и способов участия. | Прозрачность без раскрытия частных данных. |
 
 **Номенклатура:** прежние названия остаются техническими идентификаторами; имена обозначают функциональную ответственность, а не уже развёрнутых автономных агентов.
 
@@ -107,21 +107,23 @@ Our goal is reliable, understandable digital engineering: every task has a coord
 
 ## Noms de référence · Reference names · Имена
 
-| Nom | Русский | Alias historique / Historical alias |
+| Nom | Русский | Alias technique / Technical alias |
 |---|---|---|
 | Xenia | Ксения | Direction |
 | Oksana | Оксана | CURSOR |
-| Gauvain | Гавейн | FABER |
-| Bédivère | Бедивер | SCRIBA |
-| Caradoc | Карадок | VIGIL |
-| Guenièvre | Гвиневра | ATRIUM |
-| Lancelot | Ланселот | VULCANUS |
-| Merlin | Мерлин | SIBYLLA |
-| Galahad | Галахад | LIMEN |
-| Yvain | Ивейн | VOX |
-| Perceval | Персиваль | PRÆTOR |
-| Bohort | Борс | OFFICINA |
-| Taliesin | Талиесин | FORUM |
+| Maksim | Максим | FABER |
+| Pavel | Павел | SCRIBA |
+| Viktor | Виктор | VIGIL |
+| Alina | Алина | ATRIUM |
+| Alexeï | Алексей | VULCANUS |
+| Dmitri | Дмитрий | SIBYLLA |
+| Ilya | Илья | LIMEN |
+| Vera | Вера | VOX |
+| Nikolaï | Николай | PRÆTOR |
+| Boris | Борис | OFFICINA |
+| Sofia | София | FORUM |
+
+Ancienne nomenclature de présentation, conservée seulement pour retrouver les archives / Legacy display names, retained for archive references only / Прежние имена сохранены только для ссылок на архивы : Keu → Oksana ; Gauvain → Maksim ; Bédivère → Pavel ; Caradoc → Viktor ; Guenièvre → Alina ; Lancelot → Alexeï ; Merlin → Dmitri ; Galahad → Ilya ; Yvain → Vera ; Perceval → Nikolaï ; Bohort → Boris ; Taliesin → Sofia.
 
 ---
 
