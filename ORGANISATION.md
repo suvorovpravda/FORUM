@@ -4,7 +4,7 @@
 
 **Le Conseil Ardoise / The Ardoise Council / Совет Ardoise** — nomenclature de présentation à prénoms slaves, avec Xenia et Oksana au sommet. Les prénoms désignent des rôles et les appellations historiques restent les identifiants techniques. / Slavic-inspired display names, with Xenia and Oksana at the head; historical labels remain technical identifiers. / Славянские имена, Ксения и Оксана во главе; исторические обозначения остаются техническими идентификаторами.
 
-[Français](#fr) · [English](#en) · [Русский](#ru) · [État / Status](STATUS.md)
+[Français](#fr) · [English](#en) · [Русский](#ru) · [État / Status](STATUS.md) · [Méthode et avenir / Method and roadmap / Метод и план](METHODE.md)
 
 ```mermaid
 flowchart TB
