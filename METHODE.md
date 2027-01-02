@@ -150,6 +150,12 @@ VPS **запланирован, но не создан**. Удалённая и�
 
 Мы показываем видение, организацию, методы, планы, ограничения, вклады и воспроизводимые открытые результаты. Учётные данные, личная и клиентская информация, необработанные закрытые журналы, частные финансовые сведения, чувствительные сведения о безопасности и материалы с ограничениями прав остаются закрытыми. Мы не заявляем доходность, доступность сервиса или автономность без доказательств.
 
+### Qualification locale / Local qualification / Локальная проверка (2027-01-02)
+
+- **FR :** un essai fictif GenUI a affiché les deux valeurs attendues (2 et 3, total 5). OpenTelemetry a enregistré 17 événements de cette exécution de neuf secondes, sans erreur, dans son stockage local. Cette preuve valide l'affichage et la traçabilité d'un essai borné, pas l'autonomie de l'ensemble de la chaîne. Le raccord navigateur reste à qualifier dans un environnement séparé, sans compte personnel.
+- **EN:** a synthetic GenUI trial displayed the expected values (2 and 3, total 5). OpenTelemetry recorded 17 events for the nine-second execution, with no error, in local storage. This establishes the display and trace of a bounded trial, not full pipeline autonomy. Browser integration remains to be qualified in a separate environment without personal accounts.
+- **RU:** синтетическое испытание GenUI отобразило ожидаемые значения (2 и 3, сумма 5). OpenTelemetry записал 17 событий девятисекундного выполнения без ошибок в локальном хранилище. Это подтверждает отображение и трассировку ограниченного испытания, но не автономность всей цепочки. Интеграцию браузера ещё предстоит проверить в отдельной среде без личных аккаунтов.
+
 ---
 
 [FORUM](README.md) · [OFFICINA](https://github.com/suvorovpravda/Forge-3967-Labs) · [WacOS](https://github.com/suvorovpravda/WacOS) · [Organisation](ORGANISATION.md) · [STATUS](STATUS.md)
